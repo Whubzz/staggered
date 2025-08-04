@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Staggered Meter</title>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="staggered.css" />
+
+  <!-- Optional: Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+</head>
+<body>
+    <h1>We're out here gettin staggered.</h1>
+    <div id = "stagsect">
+        <form id = "staggeredform">
+            <label for = "name">Name: </label></br>
+                <input type = "text" id = "name" name = "name" required/><br /><br />
+
+            <label for = "smoke">Smoke?: </label></br>
+                yes:<input type = "checkbox" id = "smoke_yes" smoke = "smoke_yes" />
+                no:<input type = "checkbox" id = "smoke_no" smoke = "smoke_no" /></br><br/>
+
+            <label for = "tequila">Tequila?: </label></br>
+                yes:<input type = "checkbox" id = "tequila_yes" smoke = "tequila_yes" />
+                no:<input type = "checkbox" id = "tequila_no" smoke = "tequila_no" /><br /><br />
+            <label for = "shroomies">Shroomies?: </label></br>
+                yes:<input type = "checkbox" id = "shroomies_yes" smoke = "shroomies_yes" />
+                no:<input type = "checkbox" id = "shroomies_no" smoke = "shroomies_no" /><br /><br />
+
+        <button type = "sumbit" style = "border-radius: 80px;"> Submit </button>
+        </form>
+    </div>
+
+    <button type = "button" id = "resetbtn" style = "border-radius:80px;">Clear</button>
+
+    <div id = "homies">
+        <h2>Let's see whose staggered</h2>
+
+    </div>
+
+
+
+  <!-- Link to external JavaScript -->
+  <script src="staggered.js"></script>
+</body>
+</html>
